@@ -1,7 +1,7 @@
 <script lang="ts">
   import Stepper from './Stepper.svelte';
-  import { game, playerPlay, playerPass } from '$lib/game.svelte';
-  import { maxWager } from '$lib/rules';
+  import { game, playerPlay, playerPass } from '#lib/game.svelte.ts';
+  import { maxWager } from '#lib/rules.ts';
 
   let wager = $state(1);
   let showWager = $state(false);

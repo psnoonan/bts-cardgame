@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Player } from '$lib/types';
+  import type { Player } from '#lib/types.ts';
 
   type Props = {
     player: Player;

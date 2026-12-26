@@ -11,7 +11,7 @@
     dealThirdCard,
     cashOut,
     getLastResult
-  } from '$lib/game.svelte';
+  } from '#lib/game.svelte.ts';
 
   let resultFlash = $state('');
 

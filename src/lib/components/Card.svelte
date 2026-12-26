@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { Card } from '$lib/types';
-  import { SUIT_SYMBOLS } from '$lib/types';
+  import type { Card } from '#lib/types.ts';
+  import { SUIT_SYMBOLS } from '#lib/types.ts';
 
   type Props = {
     card?: Card | null;

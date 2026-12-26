@@ -1,7 +1,7 @@
 <script lang="ts">
-  import type { Card } from '$lib/types';
-  import { SUIT_SYMBOLS } from '$lib/types';
-  import { setAceValue } from '$lib/game.svelte';
+  import type { Card } from '#lib/types.ts';
+  import { SUIT_SYMBOLS } from '#lib/types.ts';
+  import { setAceValue } from '#lib/game.svelte.ts';
 
   type Props = {
     hand: Card[];
