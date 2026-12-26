@@ -13,7 +13,7 @@ import {
   handleElimination,
   cashOut,
   resetGame
-} from '$lib/game.svelte';
+} from '#lib/game.svelte.ts';
 
 describe('game state machine', () => {
   beforeEach(() => {

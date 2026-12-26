@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createDeck, shuffle, dealCard } from '$lib/deck';
+import { createDeck, shuffle, dealCard } from '#lib/deck.ts';
 
 describe('createDeck', () => {
   it('creates a 52-card deck', () => {

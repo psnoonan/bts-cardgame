@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { game, continueAfterAutoPass } from '$lib/game.svelte';
+  import { game, continueAfterAutoPass } from '#lib/game.svelte.ts';
   import Card from './Card.svelte';
 </script>
 

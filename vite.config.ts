@@ -1,17 +1,19 @@
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vitest/config';
-import { resolve } from 'path';
-import { fileURLToPath } from 'url';
-
-const __dirname = fileURLToPath(new URL('.', import.meta.url));
 
 export default defineConfig({
-  plugins: [sveltekit()],
+  plugins: [
+    sveltekit({
+      adapter: adapter({
+        pages: 'dist',
+        assets: 'dist',
+        fallback: 'index.html'
+      })
+    })
+  ],
   test: {
     include: ['tests/**/*.test.ts'],
-    environment: 'jsdom',
-    alias: {
-      '$lib': resolve(__dirname, 'src/lib')
-    }
+    environment: 'jsdom'
   }
 });

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { game, resetGame } from '$lib/game.svelte';
+  import { game, resetGame } from '#lib/game.svelte.ts';
 
   const standings = $derived(
     [...game.players]

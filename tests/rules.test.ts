@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { getSpread, resolveResult, maxWager } from '$lib/rules';
-import type { Card } from '$lib/types';
+import { getSpread, resolveResult, maxWager } from '#lib/rules.ts';
+import type { Card } from '#lib/types.ts';
 
 function card(rank: string, value: number | null, suit = 'hearts' as const): Card {
   return { rank: rank as Card['rank'], value, suit };

@@ -1,6 +1,6 @@
 <script lang="ts">
   import Stepper from './Stepper.svelte';
-  import { game, handleRebuy, handleElimination } from '$lib/game.svelte';
+  import { game, handleRebuy, handleElimination } from '#lib/game.svelte.ts';
 
   let amount = $state(game.activePlayer?.startingBalance ?? 20);
 </script>

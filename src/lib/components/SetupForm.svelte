@@ -1,6 +1,6 @@
 <script lang="ts">
   import Stepper from './Stepper.svelte';
-  import { game, startGame } from '$lib/game.svelte';
+  import { game, startGame } from '#lib/game.svelte.ts';
 
   let playerCount = $state(game.lastSetup?.players.length ?? 4);
   let ante = $state(game.lastSetup?.ante ?? 1);

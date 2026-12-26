@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { LogEntry } from '$lib/types';
+  import type { LogEntry } from '#lib/types.ts';
 
   type Props = {
     entries: LogEntry[];

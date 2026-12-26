@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { game, advanceAfterResult } from '$lib/game.svelte';
+  import { game, advanceAfterResult } from '#lib/game.svelte.ts';
 
   const result = $derived(game.lastResult);
   const postPenalty = $derived(
